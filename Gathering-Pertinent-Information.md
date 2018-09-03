@@ -91,7 +91,12 @@ through a strong electric field which in term is used to describe the pattern of
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/25/AirCombi_Hockdruck.JPG
 
-                                              DIRECT SOLUTION'S
+                                            
+
+
+
+
+                                             DIRECT SOLUTION'S
 
 1. **Automatic paint sprayers**:
 The automatic spray gun operates without internal control i.e. the automising air
