@@ -9,6 +9,7 @@
 5.	Battery 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4wHeJD-hFL50jUjeq9M4mnflQGxA6arjXXJXqxH41RyGV0qEi)
+
 6.	Control unit
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc58K6Np8YOglab7UyiZ5tzNxsCYa6-9f2efPHfJhBj2iw2HEw) 
@@ -18,8 +19,12 @@
 ![](https://c1.staticflickr.com/8/7314/16280188158_09bf3536a1_b.jpg)
 
 8.	Sprocket
+
 ![](https://cdn.pixabay.com/photo/2014/02/22/10/28/gears-271938_960_720.jpg)
 9.	 Flow control valve
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Valve.jpg/450px-Valve.jpg)
+
 10.	Spray Gun 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/25/AirCombi_Hockdruck.JPG)
