@@ -8,7 +8,7 @@ Building and construction is one of the major industries around the world.In thi
 
 ![](http://www.rroij.com/articles-images/IJIRSET-644-g012.gif)
 
-                                                       ****SOURCES
+                                                       SOURCES
 
 sources : youtube 
           books
@@ -17,7 +17,7 @@ sources : youtube
           online shops
 
 
-                                          **Solutions to the problem**
+                                          Solutions to the problem
 
 •	**Airless sprayers** : 
 An airless sprayers simplifies painting in two ways: 1st), if you want to speed up a job that requires several gallons
