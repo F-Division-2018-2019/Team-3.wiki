@@ -9,7 +9,9 @@
 6.	Control unit
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc58K6Np8YOglab7UyiZ5tzNxsCYa6-9f2efPHfJhBj2iw2HEw) 
+
 7.	Solenoid valve
+
 ![](https://c1.staticflickr.com/8/7314/16280188158_09bf3536a1_b.jpg)
 8.	Sprocket
 9.	 Flow control valve
