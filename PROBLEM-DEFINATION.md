@@ -41,3 +41,6 @@ goals can be ranked in order of decreasing value of importance and hence it is p
 * Designers : Srikar, Amruta, Ananth, Nikita
 * client : Madhu madam
 * users : artist
+ 
+                                                  VERSION 1.2
+Design a automatic wall painting machine with maximum weight 4kg and size 15.6inch . It should be portable and should store more than two colour. Machine should indicate the process of completion and the amount of paint left in it . Cost of the machine should not exceed Rs 5000/-
