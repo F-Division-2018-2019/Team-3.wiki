@@ -1,8 +1,8 @@
                                                   # INTRODUCTION
-The use of spraying robotized was proven to be very feasible and convenient. We have developed a robotized spraying machine, which reduces the work load. we have mounted a equipment on the machine which helps the machine to be flexible (to move) along the exterior walls of a building. It is computer controlled which is activated by operator using switches on the control panel. Robotized machine will reduce the cost of painting. Machines are way more efficient than “man”. The machine we build is easily portable and reduces the cost of expense. Despite the wide spread of the applications of robots, interior wall designing has taken a small part of the Wide spread applications. 
+The use of spraying robotized was proven to be very feasible and convenient. We have developed a robotized spraying machine, which reduces the work load. we have mounted a equipment on the machine which helps the machine to be flexible (to move) along the exterior walls of a building. It is computer controlled which is activated by operator using switches on the control panel. Robotized machine will reduce the cost of painting. Machines are way more efficient than “man”. The machine we build is easily portable and reduces the cost of expense. Despite the wide spread of the applications of robots, interior wall designing has taken a small part of the Wide spread applications.[1] 
 ![](http://spaziobelo.com.mx/wp-content/uploads/2015/04/FANUC-P-250iA-634x400_c.png)
 
-Building and construction is one of the major industries around the world.In this fast moving life construction industries is also growing rapidly.But the labors in the construction industries are not sufficient .This sufficient labors in the construction industry is because of the difficulty in the work.In construction industries,during the work in tall building or in sites where there is more risky situation like interior area in the city. Due to the elegant and simple control system it can control noise vibrations and does silent operation and no vibration is produced.It has longer life,flexibility and it is efficient and dependable,and the installation is simple and the maintenance is also easy. some of the conditions that have to be considered while using this robot is that the system is operates in pneumatic, so it needs air tank or compressor and the electric shock is always there,which makes the machines ugly and dust and dirt are adhering to them. The life of the parts like seals,packing and gaskets etc.,are very short but,they are essential to prevent leakages so that the system becomes costlier.
+Building and construction is one of the major industries around the world.In this fast moving life construction industries is also growing rapidly.But the labors in the construction industries are not sufficient .This sufficient labors in the construction industry is because of the difficulty in the work.In construction industries,during the work in tall building or in sites where there is more risky situation like interior area in the city. Due to the elegant and simple control system it can control noise vibrations and does silent operation and no vibration is produced.It has longer life,flexibility and it is efficient and dependable,and the installation is simple and the maintenance is also easy. some of the conditions that have to be considered while using this robot is that the system is operates in pneumatic, so it needs air tank or compressor and the electric shock is always there,which makes the machines ugly and dust and dirt are adhering to them. The life of the parts like seals,packing and gaskets etc.,are very short but,they are essential to prevent leakages so that the system becomes costlier.[2]
 
 ![](http://www.rroij.com/articles-images/IJIRSET-644-g001.gif)
 
@@ -25,33 +25,33 @@ of paint, you can apply it twice as fast as with the roller or the brush. 2nd), 
 on woodwork or doors,the airless sprayers can lay a flaw-less paint.
 An Airless sprayers work by pumping paint at a very high pressure, upto 3,000psi, through a hose and out
 a tiny hole in the spray gun tip.The tip is designed to break up the paint evenly into a fan-shaped spray pattern 
-of tiny droplets. Using different tips,you can spray thin liquids like stain, lacquer and varnish or thicker liquid like latex. 
+of tiny droplets. Using different tips,you can spray thin liquids like stain, lacquer and varnish or thicker liquid like latex.[3]
 ![](https://cdn.pixabay.com/photo/2012/04/15/19/46/car-35085_960_720.png)
 
 
 •	 **Electric spray paint roller**:
 Electric rollers generally come as single unit, comprising the roller, a tube and an eletric motor. Paint is pumped
 directly from the paint can onto the roller as you are rolling the paint onto the wall. The paint 
-flow is usally controlled by a button on the roller.
+flow is usally controlled by a button on the roller.[4]
  
 •	**Diaphragm paint sprayer**:
 The electric motor drives the hydraulic pump via a planetary gear.A piston is moved up and down ,conveying 
 hydraulic oil under the diaphragm.The diaphragm which forms a hermetic seal between the oil chamber, is set into an oscillating movement.The downward movement of the diaphragm opens the poppet intake valve automatically and 
 coating material is drawn in through the suction system from the container. The upward movement of the 
-diaphragm displaces the coating material, opening the discharge ball or the outlet valve while intake valve closes.
+diaphragm displaces the coating material, opening the discharge ball or the outlet valve while intake valve closes.[5]
 ![](https://media.defense.gov/2009/Aug/04/2000509842/780/780/0/090803-F-7814K-006.JPG)
 
 •       **Gun sprayers**:
 The gun uses the air to atomise (break up) the paint and apply it to the surface.
 Air and paint enters the gun through separate channels and are mixed using an air cap
-to form a controlled pattern,known as fan.
+to form a controlled pattern,known as fan.[6]
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRur9cczXUVmPEYQtcymchuqPJ6t8QBSJiKkDTrtqJ7dg3hioda)
 
 •	**Electrostatic spray painting**:
 The paint is atomised in a static field which is formed at the end of electrostatic spray gun .Just before 
 the fog of paint leaves the nozzle,it is given a positive charge.The charged paint droplets are sprayed 
-through a strong electric field which in term is used to describe the pattern of forces.
+through a strong electric field which in term is used to describe the pattern of forces.[7]
 
 
                                                   Parts
@@ -211,4 +211,12 @@ flow control valve | 450 Rs.|
 Spray Gun   |        200 Rs.|
 TOTAL          |     4,610 Rs.|
 
+                                                     Reference 
 
+1.
+2.Mohamed T. Sorour, Mohamed A. Abdellatif, Ahmed A. Ramadan, and Ahmed A. Abo-Ismail, Development 
+3. https://www.familyhandyman.com/painting/painting-with-an-airless-sprayer/view-all/
+4.author:Vanda Coatings
+https://vandacoatings.co.uk/blog/
+5.author:J. Wagner GmbH
+https://www.wagner-group.com/en/contractor/knowledge/diaphragms/
