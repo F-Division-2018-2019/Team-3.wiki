@@ -17,7 +17,7 @@ Following is the information obtained from basic research and customer interacti
 observation and from lit.survey|Requirements|
 -------------------------------|------------|
 based on the weight of other machine and weight that a person can carry|the total weight must be below 4 kg|
-based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs6000|
+based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs4000|
 based on the storage capacity of the paint of  other machine|it should be less than 500ml|
 
 # list of design objectives
@@ -25,28 +25,8 @@ based on the storage capacity of the paint of  other machine|it should be less t
 * machine must be affordable
 * machine should contain storage vault
 
-prioritize the identified design objective
-
-|goals |portable|storage vault|affordable|score
--------|--------|-------------|----------|-----
-portable|**|1|1|2
-storage vault|0|**|1|1
-affordable|0|0|**|0
-
-goals can be ranked in order of decreasing value of importance and hence it is portable,storage vault and affordable
-
-# problem defination
-*Need Statement : wall painting machine
-* Designers : Amruta-606,Anath-620,Srikar-642,Nikita-645
-* client : Madhu Aundi
-* users : Madhu Asundi
- 
-                                                  VERSION 1.2
-Design a automatic wall painting machine with maximum weight 4kg and size 15.6inch . It should be portable and should store more than two colour. Machine should indicate the process of completion and the amount of paint left in it . Cost of the machine should not exceed Rs 5000/-
+|goals |portable|storage vault|affordable
+-------|--------|-------------|----------
 
 
-                                                  VERSION 1.3
 
-Apartment builder AB is looking for the artist for wall painting . But , artist are rare  to find and with few artists he
-may not be able to meet the deadline .He is looking for the alternatives.
-Design a automatic wall painting machine with maximum weight 4kg and size 15.6inch . It should be portable and should store more than two colour. Machine should indicate the process of completion and the amount of paint left in it . Cost of the machine should not exceed Rs 5000/-
