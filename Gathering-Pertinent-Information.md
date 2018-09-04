@@ -220,13 +220,13 @@ TOTAL          |     4,610 Rs.|
        author: Dhananjay.v.bansod
        author: Abhilash.j.khandar
        author: Roshan.r.more
-2.authors: Mohamed T. Sorour
+2.author: Mohamed T. Sorour
+  
+  author: Mohamed A. Abdellatif
 
-         : Mohamed A. Abdellatif
+  author:Ahmed A. Ramadan 
 
-         :Ahmed A. Ramadan 
-
-         :Ahmed A. Abo-Ismail, Development
+  author:Ahmed A. Abo-Ismail, Development
 
 3. https://www.familyhandyman.com/painting/painting-with-an-airless-sprayer/view-all/
 
