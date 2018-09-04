@@ -11,6 +11,12 @@ sl.no|Questoins such as|This questions help the designer to|
 8|should it indicate after the completion process?|functions
 9|should it indicate the paint left out?|function
 10|should the machine design the wall or paint it plane?|objective
+11|what is the max size of wall that has to be painted by machine|constraint|
+12|should the machine spray or paint?|function|
+13|should machine clean the wall before painting?|function|
+14|should it run on electricity?|function|
+15|should it have battery backup?|function|
+
 
 Following is the information obtained from basic research and customer interaction
 
