@@ -25,6 +25,19 @@ based on the storage capacity of the paint of  other machine|it should be less t
 * machine must be affordable
 * machine should contain storage vault
 
-|goals |portable|storage vault|affordable
--------|--------|-------------|----------
+prioritize the identified design objective
 
+|goals |portable|storage vault|affordable|score
+
+-------|--------|-------------|----------|-----
+portable|**|1|1|0|2
+storage vault|0|**|1|0|1
+affordable|0|0|**|0|0
+
+goals can be ranked in order of decreasing value of importance and hence it is portable,storage vault and affordable
+
+# problem defination
+*Need Statement : wall painting machine
+* Designers : Srikar, Amruta, Ananth, Nikita
+* client : Madhu madam
+* users : artist
