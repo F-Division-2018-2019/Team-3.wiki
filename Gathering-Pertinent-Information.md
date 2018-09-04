@@ -221,7 +221,7 @@ TOTAL          |     4,610 Rs.|
        author: Abhilash.j.khandar
        author: Roshan.r.more
 2.Mohamed T. Sorour, Mohamed A. Abdellatif, Ahmed A. Ramadan, and Ahmed A. Abo-Ismail, Development
- 
+
 3. https://www.familyhandyman.com/painting/painting-with-an-airless-sprayer/view-all/
 
 4.author:Vanda Coatings
