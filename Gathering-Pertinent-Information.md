@@ -192,15 +192,16 @@ The machine is fully optimized for power saving and less space requirement.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Sharp_3_Axis_Vertical_Mill_Full_View.jpg/191px-Sharp_3_Axis_Vertical_Mill_Full_View.jpg)
 
                                                 COST ESTIMATION
-
-frame stand        : 600 Rs.
-wheels             : 700 Rs. (four)
-D.C.motor          : 300 Rs.
-I.R.sensor         : 270 Rs.
-Battery            : 320 Rs.
-control unit       : 1,200 Rs.
-3/2 Solenoid       : 450 Rs.
-Sprocket           : 120 Rs.
-flow control valve : 450 Rs.
-Spray Gun          : 200 Rs.
-TOTAL              : 4,610 Rs.
+parts|cost|
+-----|----|
+frame stand |        600 Rs.|
+wheels  |            700 Rs. (four)|
+D.C.motor |          300 Rs.|
+I.R.sensor |         270 Rs.|
+Battery |            320 Rs.|
+control unit  |      1,200 Rs.|
+3/2 Solenoid  |      450 Rs.|
+Sprocket  |          120 Rs.|
+flow control valve | 450 Rs.|
+Spray Gun   |        200 Rs.|
+TOTAL          |     4,610 Rs.|
