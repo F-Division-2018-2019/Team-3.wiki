@@ -37,7 +37,7 @@ goals can be ranked in order of decreasing value of importance and hence it is p
 
 # problem defination
 *Need Statement : wall painting machine
-* Designers : Srikar, Amruta, Ananth, Nikita
+* Designers : Amruta-606,Anath-620,Srikar-642,Nikita-645
 * client : Madhu Aundi
 * users : Madhu Asundi
  
