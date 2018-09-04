@@ -241,7 +241,8 @@ https://www.wagner-group.com/en/contractor/knowledge/diaphragms/
 7.author:Vanda Coatings
 https://vandacoatings.co.uk/blog/
 
-8.
+8.author:Sibasish Ghosh
+https://www.electrical4u.com/
 
 9.author: Tarun Agarwal
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
