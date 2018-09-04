@@ -1,21 +1,21 @@
 
-sl.no|Questoins such as|This questions help the designer to|
------|-----------------|-----------------------------------|
-1    |what is the max weight and size of the wall painting machine?|objective
-2    |what should be the size of the storage valut?|  objective
-3    |what should be the cost of wall painting machine?|constraint
-4    |Do you often carry machine?|function
-5    |how many different colours needed to be stored?|function
-6|should it be manual or automatic?|objective
+sl.no|Questoins such as|This questions help the designer to|answers to the question|
+-----|-----------------|-----------------------------------|-----------------------|
+1    |what is the max weight and size of the wall painting machine?|objective|weight-4kg,size-1*1.5ft|
+2    |what should be the size of the storage valut?|  objective|500ml|
+3    |what should be the cost of wall painting machine?|constraint|4000|
+4    |Do you often carry machine?|function|yes|
+5    |how many different colours needed to be stored?|function|2|
+6|should it be manual or automatic?|objective|automatic|
 7|what are other features expected?|function
-8|should it indicate after the completion process?|functions
-9|should it indicate the paint left out?|function
-10|should the machine design the wall or paint it plane?|objective
-11|what is the max size of wall that has to be painted by machine|constraint|
-12|should the machine spray or paint?|function|
-13|should machine clean the wall before painting?|function|
-14|should it run on electricity?|function|
-15|should it have battery backup?|function|
+8|should it indicate after the completion process?|functions|yes|
+9|should it indicate the paint left out?|function|yes|
+10|should the machine design the wall or paint it plane?|objective|paint|
+11|what is the max size of wall that has to be painted by machine|constraint|20*26inches
+12|should the machine spray or paint?|function|spray|
+13|should machine clean the wall before painting?|function|no|
+14|should it run on electricity?|function|yes|
+15|should it have battery backup?|function|yes|
 
 
 Following is the information obtained from basic research and customer interaction
