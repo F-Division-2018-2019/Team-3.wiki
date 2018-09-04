@@ -246,3 +246,9 @@ https://www.electrical4u.com/
 
 9.author: Tarun Agarwal
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+10.Hersehel Discovers Inrared light-Infrared Processing and Analysis cente (IPAC) California Institute of Technology
+what is infrared sensor?- Wise GEEK
+
+11.
+ 
