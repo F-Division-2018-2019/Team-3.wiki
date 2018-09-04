@@ -16,6 +16,8 @@ sl.no|Questoins such as|This questions help the designer to|answers to the quest
 13|should machine clean the wall before painting?|function|no|
 14|should it run on electricity?|function|yes|
 15|should it have battery backup?|function|yes|
+16|should be eco-friendly?|objective| yes
+
 
 
 Following is the information obtained from basic research and customer interaction
@@ -36,5 +38,5 @@ based on the storage capacity of the paint of  other machine|it should be less t
 Portable|0|1|1|2
 
 
-
+VER
 
