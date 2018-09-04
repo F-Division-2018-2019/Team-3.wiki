@@ -13,6 +13,7 @@ sl.no|Questoins such as|This questions help the designer to|
 10|should the machine design the wall or paint it plane?|objective
 
 Following is the information obtained from basic research and customer interaction
+
 observation and from lit.survey|Requirements|
 -------------------------------|------------|
 based on the weight of other machine and weight that a person can carry|the total weight must be below 4 kg|
