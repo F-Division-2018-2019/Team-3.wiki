@@ -26,6 +26,8 @@ on woodwork or doors,the airless sprayers can lay a flaw-less paint.
 An Airless sprayers work by pumping paint at a very high pressure, upto 3,000psi, through a hose and out
 a tiny hole in the spray gun tip.The tip is designed to break up the paint evenly into a fan-shaped spray pattern 
 of tiny droplets. Using different tips,you can spray thin liquids like stain, lacquer and varnish or thicker liquid like latex. 
+![](https://cdn.pixabay.com/photo/2012/04/15/19/46/car-35085_960_720.png)
+
 
 •	 **Electric spray paint roller**:
 Electric rollers generally come as single unit, comprising the roller, a tube and an eletric motor. Paint is pumped
@@ -205,3 +207,5 @@ Sprocket  |          120 Rs.|
 flow control valve | 450 Rs.|
 Spray Gun   |        200 Rs.|
 TOTAL          |     4,610 Rs.|
+
+
