@@ -132,7 +132,8 @@ We will use “lead acid battery “which is rechargeable.
  
 •**Control unit** : 
 Controller unit is used to control the function all the parts of machine.
-And also to control the activity (switching on/off) the machine.
+And also to control the activity (switching on/off) the machine. Control unit works
+by receiving input information that it converts into control signal.[11] 
 
 •**3/2 Solenoid valve** :
 The solenoid valve is an electrical device which converts the electrical energy into straight line motion and force.
