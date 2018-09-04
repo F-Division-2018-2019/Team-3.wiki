@@ -92,9 +92,9 @@ through a strong electric field which in term is used to describe the pattern of
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Valve.jpg/450px-Valve.jpg)
 
-10.	Spray Gun 
+10.	Spray Gun
 
-![](https://upload.wikimedia.org/wikipedia/commons/2/25/AirCombi_Hockdruck.JPG
+![](https://upload.wikimedia.org/wikipedia/commons/2/25/AirCombi_Hockdruck.JPG)
 
                                             
 
