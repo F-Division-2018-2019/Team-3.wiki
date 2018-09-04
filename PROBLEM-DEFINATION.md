@@ -29,9 +29,9 @@ prioritize the identified design objective
 
 |goals |portable|storage vault|affordable|score
 -------|--------|-------------|----------|-----
-portable|**|1|1|0|2
-storage vault|0|**|0|1|1
-affordable|0|0|**|0|0
+portable|**|1|1|2
+storage vault|0|**|1|1
+affordable|0|0|**|0
 
 goals can be ranked in order of decreasing value of importance and hence it is portable,storage vault and affordable
 
