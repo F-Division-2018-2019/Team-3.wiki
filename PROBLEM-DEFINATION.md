@@ -27,6 +27,7 @@ based on the storage capacity of the paint of  other machine|it should be less t
 
 |goals |portable|storage vault|affordable
 -------|--------|-------------|----------
+Portable|0|1|1|2
 
 
 
