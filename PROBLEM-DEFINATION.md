@@ -28,7 +28,6 @@ based on the storage capacity of the paint of  other machine|it should be less t
 prioritize the identified design objective
 
 |goals |portable|storage vault|affordable|score
-
 -------|--------|-------------|----------|-----
 portable|**|1|1|0|2
 storage vault|0|**|1|0|1
