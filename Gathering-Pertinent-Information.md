@@ -236,5 +236,12 @@ https://vandacoatings.co.uk/blog/
 5.author:J. Wagner GmbH
 https://www.wagner-group.com/en/contractor/knowledge/diaphragms/
 
+6.https://en.wikipedia.org/wiki/Spray_painting
+
+7.author:Vanda Coatings
+https://vandacoatings.co.uk/blog/
+
+8.
+
 9.author: Tarun Agarwal
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
