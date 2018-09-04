@@ -39,11 +39,14 @@ The electric motor drives the hydraulic pump via a planetary gear.A piston is mo
 hydraulic oil under the diaphragm.The diaphragm which forms a hermetic seal between the oil chamber, is set into an oscillating movement.The downward movement of the diaphragm opens the poppet intake valve automatically and 
 coating material is drawn in through the suction system from the container. The upward movement of the 
 diaphragm displaces the coating material, opening the discharge ball or the outlet valve while intake valve closes.
+![](https://media.defense.gov/2009/Aug/04/2000509842/780/780/0/090803-F-7814K-006.JPG)
 
 •       **Gun sprayers**:
 The gun uses the air to atomise (break up) the paint and apply it to the surface.
 Air and paint enters the gun through separate channels and are mixed using an air cap
 to form a controlled pattern,known as fan.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRur9cczXUVmPEYQtcymchuqPJ6t8QBSJiKkDTrtqJ7dg3hioda)
 
 •	**Electrostatic spray painting**:
 The paint is atomised in a static field which is formed at the end of electrostatic spray gun .Just before 
