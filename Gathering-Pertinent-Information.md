@@ -10,11 +10,11 @@ Building and construction is one of the major industries around the world.In thi
 
                                                        SOURCES
 
-sources : youtube 
-          books
-          online websites
-          journals
-          online shops
+sources : youtube ,
+          books,
+          online websites,
+          journals,
+          online shops.
 
 
                                           Solutions to the problem
@@ -24,13 +24,13 @@ An airless sprayers simplifies painting in two ways: 1st), if you want to speed 
 of paint, you can apply it twice as fast as with the roller or the brush. 2nd), if you want a glass-smooth finish 
 on woodwork or doors,the airless sprayers can lay a flaw-less paint.
 An Airless sprayers work by pumping paint at a very high pressure, upto 3,000psi, through a hose and out
-a tiny hole in the spray gun tip.the tip is designed to break up the paint evenly into a fan-shaped spray pattern 
-of tiny droplets. using different tips,you can spray thin liquids like stain, lacquer and varnish or thicker liquid like latex. 
+a tiny hole in the spray gun tip.The tip is designed to break up the paint evenly into a fan-shaped spray pattern 
+of tiny droplets. Using different tips,you can spray thin liquids like stain, lacquer and varnish or thicker liquid like latex. 
 
 •	 **Electric spray paint roller**:
-Electric rollers generally come as single unit, comprising the roller, a tube and an eletric motor. paint is pumped
-directly from the paint can onto the roller as you are rolling the paint onto the wall. the paint 
-flow is usally controled by a button on the roller.
+Electric rollers generally come as single unit, comprising the roller, a tube and an eletric motor. Paint is pumped
+directly from the paint can onto the roller as you are rolling the paint onto the wall. The paint 
+flow is usally controlled by a button on the roller.
  
 •	**Diaphragm paint sprayer**:
 The electric motor drives the hydraulic pump via a planetary gear.A piston is moved up and down ,conveying 
@@ -107,7 +107,6 @@ This device converts electrical energy into mechanical energy.
 
 _PRINCIPLE INVOLVED_
 The magnetic interaction between rotor and the stator will generate the spin.
-
 DC motors are widely used because of speed and motion control.
 
 *** I.R.Sensor** : 
@@ -119,7 +118,7 @@ To detect the motion of object.
 1.PLANKS RADIATION : every object at temperature T not equal 0 
 Emits radiation
 2.STEPHAN - BOLTZMANN LAW : the total energy emitted at all wavelengths
-By black body is related to absolute temperature .
+by black body is related to absolute temperature .
 3.WEIN'S displacement law : objects of different temperature emit spectra .That peak at different wavelengths.
 
 ***Battery** : 
@@ -136,8 +135,8 @@ The solenoid valve is used to control the flow and rate.
 This valve is controlled by electrical unit.
 
 •**Sprocket** : 
-A sprocket is a profiled wheel with teeths, or cogs. Sprocket is used
-To rotate the chain. which helps in movement of spray gun.
+A sprocket is a profiled wheel with teeths or cogs. Sprocket is used
+To rotate the chain. Which helps in movement of spray gun.
 
 
 •**Flow  control valve** : used to control the amount of paint flowing into spray gun.
