@@ -28,7 +28,7 @@ based on the weight of other machine and weight that a person can carry|the tota
 based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs4000|
 based on the storage capacity of the paint of  other machine|it should be less than 500ml|
 
-# list of design objectives
+# List of design objectives
 * machine must be portable
 * machine must be affordable
 * machine should contain storage vault
