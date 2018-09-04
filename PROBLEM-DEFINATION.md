@@ -35,9 +35,11 @@ based on the storage capacity of the paint of  other machine|it should be less t
 
  Pair-wise Comparison Chart
 
-|Goals|Automatic|Paint plane|Eco-friendly|
+|Goals|Paint plane|Automatic|Eco-friendly|
 ------|---------|-----------|------------|
-Automatic|Paint plane|Eco-friendly|
+paint palne|***|1|1|
+automatic|0|***|1|
+eco-friendly|0|0|***|
 Goals can be ranked in order of decreasing value of importance and hence it is automatic,paint plane,eco-friendly.
 
                                                 VERSION 1.1
