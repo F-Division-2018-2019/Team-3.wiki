@@ -48,3 +48,6 @@ Design a automatic wall painting machine with maximum weight 4kg and size 15.6in
 
                                                   VERSION 1.3
 
+Apartment builder AB is looking for the artist for wall painting . But , artist are rare  to find and with few artists he
+may not be able to meet the deadline .He is looking for the alternatives.
+Design a automatic wall painting machine with maximum weight 4kg and size 15.6inch . It should be portable and should store more than two colour. Machine should indicate the process of completion and the amount of paint left in it . Cost of the machine should not exceed Rs 5000/-
