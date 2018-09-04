@@ -11,7 +11,7 @@ sl.no|Questoins such as|This questions help the designer to|answers to the quest
 8|should it indicate after the completion process?|functions|yes|
 9|should it indicate the paint left out?|function|yes|
 10|should the machine design the wall or paint it plane?|objective|paint|
-11|what is the max size of wall that has to be painted by machine|constraint|20*26inches
+11|what is the max size of wall that has to be painted by machine|constraint|20*20inches
 12|should the machine spray or paint?|function|spray|
 13|should machine clean the wall before painting?|function|no|
 14|should it run on electricity?|function|yes|
