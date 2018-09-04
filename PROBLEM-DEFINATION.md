@@ -29,9 +29,14 @@ based on the cost of completing products in the market|cost of the machine shoul
 based on the storage capacity of the paint of  other machine|it should be less than 500ml|
 
 # List of design objectives
-* machine must be portable
-* machine must be affordable
-* machine should contain storage vault
+* Machine should be automatic
+* Machine should paint plane  
+* Machine should be Eco-Friendly
+
+ Pair-wise Comparison Chart
+|Goals|Automatic|Paint plane|Eco-friendly|
+------|---------|-----------|------------|
+Automatic|Paint plane|Eco-friendly|
 
 
                                                   VERSION 1.2
