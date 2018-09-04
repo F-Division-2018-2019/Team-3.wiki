@@ -1,8 +1,8 @@
 
 sl.no|Questoins such as|This questions help the designer to|answers to the question|
 -----|-----------------|-----------------------------------|-----------------------|
-1    |what is the max weight and size of the wall painting machine?|objective|weight-4kg,size-1*1.5ft|
-2    |what should be the size of the storage valut?|  objective|500ml|
+1    |what is the max weight and size of the wall painting machine?|constraint|weight-4kg,size-1*1.5ft|
+2    |what should be the size of the storage valut?| constraints|500ml|
 3    |what should be the cost of wall painting machine?|constraint|4000|
 4    |Do you often carry machine?|function|yes|
 5    |how many different colours needed to be stored?|function|2|
