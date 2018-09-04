@@ -34,7 +34,9 @@ based on the storage capacity of the paint of  other machine|it should be less t
 * Machine should be Eco-Friendly
 
  Pair-wise Comparison Chart
+
 |Goals|Automatic|Paint plane|Eco-friendly|
+
 ------|---------|-----------|------------|
 Automatic|Paint plane|Eco-friendly|
 
