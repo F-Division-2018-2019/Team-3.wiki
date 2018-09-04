@@ -11,3 +11,11 @@ sl.no|Questoins such as|This questions help the designer to|
 8|should it indicate after the completion process?|functions
 9|should it indicate the paint left out?|function
 10|should the machine design the wall or paint it plane?|objective
+
+Following is the information obtained from basic research and customer interaction
+observation and from lit.survey|Requirements|
+-------------------------------|------------|
+based on the weight of other machine and weight that a person can carry|the total weight must be below 4 kg|
+based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs4000|
+based on the storage capacity of the paint of  other machine|it should be less than 500ml|
+
