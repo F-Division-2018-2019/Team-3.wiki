@@ -108,11 +108,11 @@ Wheels helps the machine to move
 
 **•D.C. Motor** :
 DC motor are parts of electric motor which use DC power source.
-This device converts electrical energy into mechanical energy.
+This device converts electrical energy into mechanical energy.[8]
 
 _PRINCIPLE INVOLVED_
 The magnetic interaction between rotor and the stator will generate the spin.
-DC motors are widely used because of speed and motion control.
+DC motors are widely used because of speed and motion control.[8]
 
 *** I.R.Sensor** : 
 Also known as INFRARED SENSOR  is an  electronic instrument that
@@ -236,3 +236,5 @@ https://vandacoatings.co.uk/blog/
 5.author:J. Wagner GmbH
 https://www.wagner-group.com/en/contractor/knowledge/diaphragms/
 
+9.author: Tarun Agarwal
+https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
