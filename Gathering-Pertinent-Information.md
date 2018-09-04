@@ -220,9 +220,13 @@ TOTAL          |     4,610 Rs.|
        author: Dhananjay.v.bansod
        author: Abhilash.j.khandar
        author: Roshan.r.more
-2.Mohamed T. Sorour, Mohamed A. Abdellatif, Ahmed A. Ramadan, and Ahmed A. Abo-Ismail, Development 
+2.Mohamed T. Sorour, Mohamed A. Abdellatif, Ahmed A. Ramadan, and Ahmed A. Abo-Ismail, Development
+ 
 3. https://www.familyhandyman.com/painting/painting-with-an-airless-sprayer/view-all/
+
 4.author:Vanda Coatings
 https://vandacoatings.co.uk/blog/
+
 5.author:J. Wagner GmbH
 https://www.wagner-group.com/en/contractor/knowledge/diaphragms/
+
