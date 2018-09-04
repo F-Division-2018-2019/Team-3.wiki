@@ -138,11 +138,11 @@ by receiving input information that it converts into control signal.[11]
 •**3/2 Solenoid valve** :
 The solenoid valve is an electrical device which converts the electrical energy into straight line motion and force.
 The solenoid valve is used to control the flow and rate.
-This valve is controlled by electrical unit.
+This valve is controlled by electrical unit.[12]
 
 •**Sprocket** : 
 A sprocket is a profiled wheel with teeths or cogs. Sprocket is used
-To rotate the chain. Which helps in movement of spray gun.
+To rotate the chain. Which helps in movement of spray gun.[13]
 
 
 •**Flow  control valve** : used to control the amount of paint flowing into spray gun.
@@ -251,5 +251,10 @@ https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 10.Hersehel Discovers Inrared light-Infrared Processing and Analysis cente (IPAC) California Institute of Technology
 what is infrared sensor?- Wise GEEK
 
-11.
- 
+11.author: Hope
+
+ https://www.computerhope.com/jargon/c/contunit.html
+
+12.
+
+13. Oxford English Dictionary (2nd ed.). Oxford University Press. 1989. cog, n. 1. a. One of a series of teeth or similar projections on the circumference of a wheel, or the side of a bar, etc., which, by engaging with corresponding projections on another wheel, etc., transmit or receive motion.
