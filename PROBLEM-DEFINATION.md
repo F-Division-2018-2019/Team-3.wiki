@@ -35,9 +35,10 @@ based on the storage capacity of the paint of  other machine|it should be less t
 
 
                                                   VERSION 1.2
-
 Design a automatic wall painting machine with maximum weight of 4kg, size 1*1.5 ft,it should be carryable or portable 
 it should have the capacity of storing 2 or more colours. And indicate the process of completion,and the amount of paint
 left in the storage valut. cost of machine should not exceeds 5000 Rs.
 
                                                    VERSION 1.3
+
+Apartment builder AB is looking for the artist for wall painting . But , artist are rare to find and with few artists he may not be able to meet the deadline . he is looking for the alternatives.Design a automatic wall painting machine with maximum weight of 4kg, size 1*1.5 ft,it should be carryable or portable it should have the capacity of storing 2 or more colours. And indicate the process of completion,and the amount of paint left in the storage valut. cost of machine should not exceeds 5000 Rs.
