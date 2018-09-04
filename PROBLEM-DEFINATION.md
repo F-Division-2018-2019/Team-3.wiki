@@ -49,7 +49,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is a
 "Design a wall painting  machine which should be automatic,paint plane and eco-friendly".
 
 
-# Identify constraints
+# Identified constraints
 1. Maximum weight and size of the painting machine should be 4kg and 1*1.5ft respectively.
 2. The size of storage valut should be 500ml.
 3. Cost of the wall painting machine should not exceed Rs5000/-.
