@@ -1,32 +1,32 @@
 
 sl.no|Questoins such as|This questions help the designer to|answers to the question|
 -----|-----------------|-----------------------------------|-----------------------|
-1    |what is the max weight and size of the wall painting machine?|constraint|weight-4kg,size-1*1.5ft|
-2    |what should be the size of the storage valut?| constraints|500ml|
-3    |what should be the cost of wall painting machine?|constraint|5000|
+1    |What is the max weight and size of the wall painting machine?|constraint|weight-4kg,size-1*1.5ft|
+2    |What should be the size of the storage valut?| constraints|500ml|
+3    |What should be the cost of wall painting machine?|constraint|5000|
 4    |Do you often carry machine?|function|yes|
-5    |how many different colours needed to be stored?|function|2|
-6|should it be manual or automatic?|objective|automatic|
-7|what are other features expected?|function
-8|should it indicate after the completion process?|functions|yes|
-9|should it indicate the paint left out?|function|yes|
-10|should the machine design the wall or paint it plane?|objective|paint|
-11|what is the max size of wall that has to be painted by machine|constraint|20*20inches
-12|should the machine spray or paint?|function|spray|
-13|should machine clean the wall before painting?|function|no|
-14|should it run on electricity?|function|yes|
-15|should it have battery backup?|function|yes|
-16|should be eco-friendly?|objective| yes
+5    |How many different colours needed to be stored?|function|2|
+6|Should it be manual or automatic?|objective|automatic|
+7|What are other features expected?|function
+8|Should it indicate after the completion process?|functions|yes|
+9|Should it indicate the paint left out?|function|yes|
+10|Should the machine design the wall or paint it plane?|objective|paint|
+11|What is the max size of wall that has to be painted by machine|constraint|20*20inches
+12|Should the machine spray or paint?|function|spray|
+13|Should machine clean the wall before painting?|function|no|
+14|Should it run on electricity?|function|yes|
+15|Should it have battery backup?|function|yes|
+16|Should be eco-friendly?|objective| yes
 
 
 
 Following is the information obtained from basic research and customer interaction
 
-observation and from lit.survey|Requirements|
+Observation and from lit.survey|Requirements|
 -------------------------------|------------|
-based on the weight of other machine and weight that a person can carry|the total weight must be below 4 kg|
-based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs5000|
-based on the storage capacity of the paint of  other machine|it should be less than 500ml|
+Based on the weight of other machine and weight that a person can carry|the total weight must be below 4 kg|
+Based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs5000|
+Based on the storage capacity of the paint of  other machine|it should be less than 500ml|
 
 # List of design objectives
 * Machine should be automatic
