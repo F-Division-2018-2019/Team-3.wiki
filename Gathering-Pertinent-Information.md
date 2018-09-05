@@ -16,7 +16,7 @@ sources : youtube ,
           online shops.
 
 
-#   Solutions to the problem
+#   SOLUTION TO THE PROBLEM
 
 •	**Airless sprayers** : 
 An airless sprayers simplifies painting in two ways: 1st), if you want to speed up a job that requires several gallons
