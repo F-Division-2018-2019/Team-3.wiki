@@ -61,4 +61,4 @@ Revised Problem definition :"Design a wall painting spray machine which should b
 
                                                    VERSION 1.3
 
-"Apartment builder AB is looking for the artist for wall painting . But , artist are rare to find and with few artists he may not be able to meet the deadline . He is looking for the alternatives.Design a  wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.The machine should indicate the process of completion and the amount of paint left in it".
+"Design a  wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.The machine should indicate the process of completion and the amount of paint left in it".
