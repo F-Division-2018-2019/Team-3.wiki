@@ -7,14 +7,6 @@ Building and construction is one of the major industries around the world.In thi
 
 ![](http://www.rroij.com/articles-images/IJIRSET-644-g012.gif)
 
-#   SOURCES
-
-sources : youtube ,
-          books,
-          online websites,
-          journals,
-          online shops.
-
 
 #   SOLUTION TO THE PROBLEM
 
@@ -53,7 +45,7 @@ the fog of paint leaves the nozzle,it is given a positive charge.The charged pai
 through a strong electric field which in term is used to describe the pattern of forces.[7]
 
 
-#      Parts
+#      PARTS
 
 1.	Frame stand
 
