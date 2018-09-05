@@ -7,7 +7,7 @@ Building and construction is one of the major industries around the world.In thi
 
 ![](http://www.rroij.com/articles-images/IJIRSET-644-g012.gif)
 
-                                                       SOURCES
+#   SOURCES
 
 sources : youtube ,
           books,
@@ -16,7 +16,7 @@ sources : youtube ,
           online shops.
 
 
-                                          Solutions to the problem
+#   Solutions to the problem
 
 •	**Airless sprayers** : 
 An airless sprayers simplifies painting in two ways: 1st), if you want to speed up a job that requires several gallons
@@ -53,7 +53,7 @@ the fog of paint leaves the nozzle,it is given a positive charge.The charged pai
 through a strong electric field which in term is used to describe the pattern of forces.[7]
 
 
-                                                  Parts
+#      Parts
 
 1.	Frame stand
 
@@ -97,7 +97,7 @@ through a strong electric field which in term is used to describe the pattern of
 
                                             
 
-                                            FUNCTION OF THE PARTS
+  #  FUNCTION OF THE PARTS
 ***Frame stand** : 
 The primary base frame is the base element provided with castor wheels.
 It supports the entire assembly of machine.
@@ -149,7 +149,7 @@ To rotate the chain. Which helps in movement of spray gun.[13]
 •**Spray gun** : is used to spray the paint. Basically use to paint.
 
 
-                                                  LINKS
+#   LINKS
 
 https://www.youtube.com/watch?v=fhXouaUAiZ8
 https://www.youtube.com/watch?v=sdO0X213p14
@@ -174,7 +174,7 @@ https://www.youtube.com/watch?v=Vxt-3VbHYdc
 
 
 
-                                             DIRECT SOLUTION'S
+  #  DIRECT SOLUTION'S
 
 1. **Automatic paint sprayers**:
 The automatic spray gun operates without internal control i.e. the automising air
@@ -196,7 +196,7 @@ The machine is fully optimized for power saving and less space requirement.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Sharp_3_Axis_Vertical_Mill_Full_View.jpg/191px-Sharp_3_Axis_Vertical_Mill_Full_View.jpg)
 
-                                                COST ESTIMATION
+ #  COST ESTIMATION
 parts|cost|
 -----|----|
 frame stand |        600 Rs.|
@@ -211,7 +211,7 @@ flow control valve | 450 Rs.|
 Spray Gun   |        200 Rs.|
 TOTAL          |     4,610 Rs.|
 
-                                                     Reference 
+#     Reference 
 
 1.International journal of emerging technologies in engineering researcher(IJETER)
 
