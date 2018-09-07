@@ -45,7 +45,7 @@ Eco-friendly|0|0|***|0|
 Goals can be ranked in order of decreasing value of importance and hence it is automatic,paint plane,eco-friendly.
 
 
-                                                VERSION 1.1
+VERSION 1.1
 "Design a wall painting  machine which should be automatic,paint plane and eco-friendly".
 
 
@@ -54,11 +54,11 @@ Goals can be ranked in order of decreasing value of importance and hence it is a
 2. The size of storage valut should be 500ml.
 3. Cost of the wall painting machine should not exceed Rs5000/-.
 
-                                                VERSION 1.2
+ VERSION 1.2
 Revised Problem definition :"Design a wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".  
 
 
 
-                                                   VERSION 1.3
+VERSION 1.3
 
 "Design a  wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.The machine should indicate the process of completion and the amount of paint left in it".
