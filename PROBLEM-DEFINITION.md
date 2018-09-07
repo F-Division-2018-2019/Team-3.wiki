@@ -46,6 +46,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is a
 
 
 VERSION 1.1
+
 "Design a wall painting  machine which should be automatic,paint plane and eco-friendly".
 
 
@@ -55,6 +56,7 @@ VERSION 1.1
 3. Cost of the wall painting machine should not exceed Rs5000/-.
 
  VERSION 1.2
+
 Revised Problem definition :"Design a wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".  
 
 
