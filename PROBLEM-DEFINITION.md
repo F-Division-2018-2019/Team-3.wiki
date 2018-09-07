@@ -29,7 +29,7 @@ Based on the storage capacity of the paint of  other machine|it should be less t
 # List of design objectives
 * Machine should be automatic
 * Machine should paint plane  
-* Machine should be paint accurately
+* Machine should  paint accurately
 
  Pair-wise Comparison Chart
 
@@ -57,11 +57,17 @@ VERSION 1.1
 Revised Problem definition :"Design a wall painting  machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".
  
 # Established function
+
 1.It should be spraying machine.
+
 2. Machine should store two different colour.
+
 3. Machine should indicate the process of completion.
+
 4. Machine should indicate the amount of paint left in it.
+
 5. Machine should have battery back up.
+
 6. Machine should run on electricity. 
 
 VERSION 1.3
