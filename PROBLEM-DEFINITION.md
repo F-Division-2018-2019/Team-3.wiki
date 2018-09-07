@@ -39,7 +39,7 @@ Paint plane|***|1|1|2|
 Automatic|0|***|1|1|
 accuracy|0|0|***|0|
 
-Goals can be ranked in order of decreasing value of importance and hence it is paint plane,automatic,accuracy
+Goals can be ranked in order of decreasing value of importance and hence it is paint plane,automatic and accuracy
 
 
 VERSION 1.1
@@ -54,13 +54,16 @@ VERSION 1.1
 
  VERSION 1.2
 
-Revised Problem definition :"Design a wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".
+Revised Problem definition :"Design a wall painting  machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".
  
 # Established function
-1. machine should store two different colour.
-2. Machine should indicate the process of completion
-3. Machine should indicate the amount of paint left in it.
+1.It should be spraying machine.
+2. Machine should store two different colour.
+3. Machine should indicate the process of completion.
+4. Machine should indicate the amount of paint left in it.
+5. Machine should have battery back up.
+6. Machine should run on electricity. 
 
 VERSION 1.3
 
-"Design a wall painting spray machine which should  paint plane,automatic and paint accurately.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.The machine should indicate the process of completion and the amount of paint left in it".
+"Design a wall painting spray machine which should  paint plane,automatic and paint accurately.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.  Machine should run on electricity and should have battery backup. The machine should indicate the process of completion and the amount of paint left in it".
