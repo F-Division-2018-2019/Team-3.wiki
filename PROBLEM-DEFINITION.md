@@ -3,7 +3,7 @@ sl.no|Questoins such as|This questions help the designer to|answers to the quest
 -----|-----------------|-----------------------------------|-----------------------|
 1    |What is the max weight and size of the wall painting machine?|constraint|weight-4kg,size-1*1.5ft|
 2    |What should be the size of the storage valut?| constraints|500ml|
-3    |What should be the cost of wall painting machine?|constraint|RS.5000|
+3    |What should be the cost of wall painting machine?|constraint|RS 5000|
 4    |Do you often carry machine?|objective|yes|
 5    |How many different colours needed to be stored?|function|2|
 6|Should it be manual or automatic?|objective|automatic|
@@ -18,8 +18,6 @@ sl.no|Questoins such as|This questions help the designer to|answers to the quest
 15|Should it have battery backup?|function|yes|
 
 
-
-
 Following is the information obtained from basic research and customer interaction
 
 Observation and from lit.survey|Requirements|
@@ -31,7 +29,7 @@ Based on the storage capacity of the paint of  other machine|it should be less t
 # List of design objectives
 * Machine should be automatic
 * Machine should paint plane  
-* Machine should be Eco-Friendly
+* Machine should be paint accurately
 
  Pair-wise Comparison Chart
 
@@ -39,15 +37,14 @@ Based on the storage capacity of the paint of  other machine|it should be less t
 ------|---------|-----------|------------|-----|
 Paint plane|***|1|1|2|
 Automatic|0|***|1|1|
-Eco-friendly|0|0|***|0|
+accuracy|0|0|***|0|
 
-
-Goals can be ranked in order of decreasing value of importance and hence it is automatic,paint plane,eco-friendly.
+Goals can be ranked in order of decreasing value of importance and hence it is paint plane,automatic,accuracy
 
 
 VERSION 1.1
 
-"Design a wall painting  machine which should be automatic,paint plane and eco-friendly".
+"Design a wall painting  machine which should  paint plane,automatic and paint accurately."
 
 
 # Identified constraints
@@ -57,10 +54,13 @@ VERSION 1.1
 
  VERSION 1.2
 
-Revised Problem definition :"Design a wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".  
-
-
+Revised Problem definition :"Design a wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".
+ 
+# Established function
+1. machine should store two different colour.
+2. Machine should indicate the process of completion
+3. Machine should indicate the amount of paint left in it.
 
 VERSION 1.3
 
-"Design a  wall painting spray machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.The machine should indicate the process of completion and the amount of paint left in it".
+"Design a wall painting spray machine which should  paint plane,automatic and paint accurately.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.The machine should indicate the process of completion and the amount of paint left in it".
