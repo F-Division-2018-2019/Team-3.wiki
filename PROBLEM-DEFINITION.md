@@ -7,7 +7,7 @@ sl.no|Questoins such as|This questions help the designer to|answers to the quest
 4    |Do you often carry machine?|function|yes|
 5    |How many different colours needed to be stored?|function|2|
 6|Should it be manual or automatic?|objective|automatic|
-
+7|       |     |     |
 8|Should it indicate after the completion process?|functions|yes|
 9|Should it indicate the paint left out?|function|yes|
 10|Should the machine design the wall or paint it plane?|objective|paint|
