@@ -220,7 +220,7 @@ The axis machine is very flexible robotic setup for the smart spray in different
 The machine can replace human operation  perfectly and be able to work 24/7 continuously .
 The machine is fully optimized for power saving and less space requirement.
 
-             ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Sharp_3_Axis_Vertical_Mill_Full_View.jpg/191px-Sharp_3_Axis_Vertical_Mill_Full_View.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Sharp_3_Axis_Vertical_Mill_Full_View.jpg/191px-Sharp_3_Axis_Vertical_Mill_Full_View.jpg)
 
                                    Fig(19):AXIS PAINTING MACHINE
 
