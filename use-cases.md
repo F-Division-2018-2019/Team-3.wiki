@@ -47,3 +47,10 @@ user|machine|
 ----|-------|
 ---|check the quantity of paint left|
 ----|notify the user to refill   
+
+6.Reloading
+
+user|machine|
+----|-------|
+refill the paint|
+---|restore the paint|
