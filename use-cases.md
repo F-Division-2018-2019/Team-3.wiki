@@ -59,3 +59,10 @@ refill the paint|
 
 # Black box diagram
 
+Input
+
+energy                                   
+
+user choice/colour selection                                                                                                                                                                                                                                                                                                                                                                                     
+
+
