@@ -54,3 +54,8 @@ user|machine|
 ----|-------|
 refill the paint|
 ---|restore the paint|
+
+
+
+# Black box diagram
+
