@@ -1,16 +1,16 @@
 # use cases
 
-Load
+* Load
 
-Turn on/off
+* Turn on/off
 
-Pattern setting/auto setting
+* Pattern setting/auto setting
 
-Read user input
+* Read user input
 
-Display for refilling
+* Display for refilling
 
-Reloading
+* Reloading
 
 1.Load
 
