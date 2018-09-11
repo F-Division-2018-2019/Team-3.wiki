@@ -41,16 +41,12 @@ user|machine|
 choose the colour needed to paint|
 ----|accept the colour input and paint| 
 
-5.Display for refilling
+5.Reloading
 
 user|machine|
 ----|-------|
 ---|check the quantity of paint left|
-----|notify the user to refill   
-
-6.Reloading
-
-user|machine|
+----|notify the user to refill |
 ----|-------|
 refill the paint|
 ---|restore the paint|
