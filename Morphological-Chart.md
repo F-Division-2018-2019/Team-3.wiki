@@ -1,7 +1,20 @@
 Sl.No|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 -----|--------|------|------|------|-----------|
-1|Power supply|Battery![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQldb2LGbWB8gjp78sMqeHefJPcngX3rfYIbnfH26vUX_G-CpZ_)|Solar battery ![](https://media.rs-online.com/t_large/F2282018-01.jpg)|  ![](https://media.defense.gov/2008/May/07/2000623328/780/780/0/080506-F-0000T-003.JPG) |  ![](http://s0.geograph.org.uk/photos/64/44/644458_9e77b821.jpg)|
-2|Data input|![](https://media.defense.gov/2013/Nov/07/2000898416/1088/820/0/131016-F-EJ686-020.JPG)|![](http://1.bp.blogspot.com/_aGZJ2AO6lrc/Sw0C9RRozRI/AAAAAAAAACU/RFAbVReEGxA/s1600/Picture+6.png)|![](https://karlklomp.nl/pro/ftg/ftg1m.jpg) |![](https://karlklomp.nl/pro/av5e/av5e001m.jpg)
-3|Painting tools|Sparyer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBDTKd7aa6fBfTEZqHmdr8N0bGycitjQEVQ_0qYh67xmWK6azr)|Painting rooler![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8olVe6j4cpsJaCfEc5q-Z-E4dKjwd3vrspfrnj5Y79OX5Qlr)|Painting brush ![](https://nashvilledesignhousepainters.com/wp-content/uploads/2015/05/nashville-interior-painting-brushes-300x200.jpg)| |
-4|Moment of painting tool|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYpDeImmbRsEmlxD19-2qvOJ3ZjH5blyPNX001lPQqeGfiCQDe)|![](http://www.tij.co.jp/graphics/tool/HVBLDCMTR_lg.jpg)|![](https://www.groschopp.com/wp-content/uploads/2016/12/open-frame-universal-motor-groschopp-300px.png)
-5|Indication |![](https://cdn.pixabay.com/photo/2014/04/03/10/54/fuel-meter-311685_960_720.png)|![](https://upload.wikimedia.org/wikipedia/commons/f/f1/Four_Hammer_bulbs.jpg)|![](https://sc01.alicdn.com/kf/HTB1CMPMNVXXXXbUXpXXq6xXFXXX0/Rush-button-with-LED-light-cube-for.jpg_350x350.jpg)
+1|Power supply|Battery![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQldb2LGbWB8gjp78sMqeHefJPcngX3rfYIbnfH26vUX_G-CpZ_)|Solar battery ![](https://media.rs-online.com/t_large/F2282018-01.jpg)|Electricity![](http://s0.geograph.org.uk/photos/64/44/644458_9e77b821.jpg)|
+2|Painting tools|Sparyer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBDTKd7aa6fBfTEZqHmdr8N0bGycitjQEVQ_0qYh67xmWK6azr)|Painting rooler![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8olVe6j4cpsJaCfEc5q-Z-E4dKjwd3vrspfrnj5Y79OX5Qlr)|Painting brush ![](https://nashvilledesignhousepainters.com/wp-content/uploads/2015/05/nashville-interior-painting-brushes-300x200.jpg)| |
+3|Indication |Buzz ![](https://sc01.alicdn.com/kf/HTB1CMPMNVXXXXbUXpXXq6xXFXXX0/Rush-button-with-LED-light-cube-for.jpg_350x350.jpg)|Keyboard ![](https://images-na.ssl-images-amazon.com/images/I/61BjBHY8sSL._SY355_.jpg)|Voice ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNeGEDS9ryAtia3HLqH8B8cSyxkiKG63Xe6BFtd4rV48Mk82-g)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
