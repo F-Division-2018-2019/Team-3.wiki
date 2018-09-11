@@ -6,9 +6,9 @@
 
 * auto settings
 
-*paint or draw
+* paint or draw
 
-
+![](https://user-images.githubusercontent.com/42764039/45358465-235a6680-b5e7-11e8-99e6-4b71ce7dab4b.PNG)
 
 1.Load
 
