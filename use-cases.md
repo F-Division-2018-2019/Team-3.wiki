@@ -8,7 +8,7 @@
 
 *paint or draw
 
-![](https://user-images.githubusercontent.com/42764039/45354459-4b43cd00-b5db-11e8-9411-43a8509e4587.PNG)
+
 
 1.Load
 
