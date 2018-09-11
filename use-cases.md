@@ -8,7 +8,7 @@
 
 * paint or draw
 
-
+![](https://user-images.githubusercontent.com/42764039/45359351-e04dc280-b5e9-11e8-80eb-e4b2ea1a38b1.PNG)
 
 1.Load
 
@@ -17,6 +17,12 @@ user|machine|
 opens the storage vault|
 loads different paints|
 ----|stores the paint|
+---|check the quantity of paint left|
+----|notify the user to refill |
+----|-------|
+refill the paint|
+---|restore the paint|
+
 
 2.Turn on
 
@@ -34,15 +40,7 @@ provide input about the height of the sprayer and distance of paint tool|
 choose the colour needed to paint|
 ----|accept the colour input and paint| 
 
-5.Reloading
 
-user|machine|
-----|-------|
----|check the quantity of paint left|
-----|notify the user to refill |
-----|-------|
-refill the paint|
----|restore the paint|
 
 
 
