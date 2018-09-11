@@ -62,4 +62,4 @@ refill the paint|
 # Black box diagram
 ![](https://user-images.githubusercontent.com/42740385/45350736-2860eb00-b5d2-11e8-8fd2-ab871e8fd9bc.png)
  # GLASS BOX
-
+![](https://user-images.githubusercontent.com/42764039/45355959-80521e80-b5df-11e8-8a48-0bd2a4eede6e.PNG)
