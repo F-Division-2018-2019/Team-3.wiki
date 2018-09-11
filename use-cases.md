@@ -63,4 +63,3 @@ refill the paint|
 ![](https://user-images.githubusercontent.com/42740385/45350736-2860eb00-b5d2-11e8-8fd2-ab871e8fd9bc.png)
  # GLASS BOX
 
-![](https://user-images.githubusercontent.com/42764039/45352386-02d5e080-b5d6-11e8-9472-60fae9bcd94a.PNG)
