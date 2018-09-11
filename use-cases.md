@@ -1,45 +1,40 @@
 # use cases
 
-* Load
+* Loading the paint
 
-* Turn on/off
+* Turn OFF/ON the machine
 
-* Auto settings
+* User input
 
-* Paint or draw
+* Painting the wall
 
 ![](https://user-images.githubusercontent.com/42764039/45359351-e04dc280-b5e9-11e8-80eb-e4b2ea1a38b1.PNG)
 
-1.Load
+1.Loading the paint
 
-user|machine|
+User|Machine|
 ----|-------|
-opens the storage vault|
-loads different paints|
-----|stores the paint|
----|check the quantity of paint left|
-----|notify the user to refill |
-----|-------|
-refill the paint|
----|restore the paint|
+Opens the storage vault|
+Loads  paints|
+----|Stores the paint|
+---|Indicate the quantity of paint left|
+----|Notify the user|
 
 
-2.Turn on
+2.Turn OFF/ON the machine
 
-user|machine|
+User|Machine|
 ----|------|
-switch on power supply|
-----|gets activated|
+Switch on power supply|
+----|Gets activated|
 
-3.Auto setting
+3.User input
 
-user|machine|
+User|Machine|
 ----|-------|
-provide input about the height of the sprayer and distance of paint tool|
----|accept the input|
-choose the colour needed to paint|
-----|accept the colour input and paint| 
-
+Instructs the machine to move|
+---|Accept the input|
+----|Paint the wall| 
 
 
 
