@@ -31,11 +31,6 @@ user|machine|
 ----|-------|
 provide input about the height of the sprayer and distance of paint tool|
 ---|accept the input|
-
-4.Read the user input
-
-user|machine|
-----|-------|
 choose the colour needed to paint|
 ----|accept the colour input and paint| 
 
