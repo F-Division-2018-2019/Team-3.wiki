@@ -7,7 +7,8 @@
 
 * Painting the wall
 
-![](https://user-images.githubusercontent.com/42764039/45359351-e04dc280-b5e9-11e8-80eb-e4b2ea1a38b1.PNG)
+![](https://user-images.githubusercontent.com/42740385/45371498-6973f200-b608-11e8-8b1e-8f04898b51fa.PNG)
+
 
 1.Loading the paint
 
