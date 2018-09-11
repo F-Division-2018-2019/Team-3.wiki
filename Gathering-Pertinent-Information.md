@@ -243,42 +243,42 @@ TOTAL          |     4,610 Rs.|
 
 1.International journal of emerging technologies in engineering researcher(IJETER)
 
-       author: Utkarsha.s.bawane
-       author: Ritesh.d.bakkar
-       author: Dhananjay.v.bansod
-       author: Abhilash.j.khandar
-       author: Roshan.r.more
-2.author: Mohamed T. Sorour
+        Utkarsha.s.bawane
+        Ritesh.d.bakkar
+        Dhananjay.v.bansod
+        Abhilash.j.khandar
+        Roshan.r.more
+2. Mohamed T. Sorour
   
-  author: Mohamed A. Abdellatif
+   Mohamed A. Abdellatif
 
-  author:Ahmed A. Ramadan 
+   Ahmed A. Ramadan 
 
-  author:Ahmed A. Abo-Ismail, Development
+   Ahmed A. Abo-Ismail, Development
 
 3. https://www.familyhandyman.com/painting/painting-with-an-airless-sprayer/view-all/
 
-4.author:Vanda Coatings
+4. Vanda Coatings
 https://vandacoatings.co.uk/blog/
 
-5.author:J. Wagner GmbH
+5. J. Wagner GmbH
 https://www.wagner-group.com/en/contractor/knowledge/diaphragms/
 
 6.https://en.wikipedia.org/wiki/Spray_painting
 
-7.author:Vanda Coatings
+7. Vanda Coatings
 https://vandacoatings.co.uk/blog/
 
-8.author:Sibasish Ghosh
+8. Sibasish Ghosh
 https://www.electrical4u.com/
 
-9.author: Tarun Agarwal
+9. Tarun Agarwal
 https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
 10.Hersehel Discovers Inrared light-Infrared Processing and Analysis cente (IPAC) California Institute of Technology
 what is infrared sensor?- Wise GEEK
 
-11.author: Hope
+11. Hope
 
  https://www.computerhope.com/jargon/c/contunit.html
 
