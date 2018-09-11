@@ -11,7 +11,8 @@
 * Display for refilling
 
 * Reloading
-![](https://user-images.githubusercontent.com/42764039/45353399-547f6a80-b5d8-11e8-9cba-ed6463fefc6d.PNG)
+
+
 
 1.Load
 
