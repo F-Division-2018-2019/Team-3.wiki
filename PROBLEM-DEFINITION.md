@@ -5,7 +5,7 @@ sl.no|Questoins such as|This questions help the designer to|answers to the quest
 2    |What should be the size of the storage valut?| constraints|500ml|
 3    |What should be the cost of wall painting machine?|constraint|RS 5000|
 4    |Do you often carry machine?|objective|yes|
-5    |How many different colours needed to be stored?|function|2|
+5    |How many different colours needed to be stored?|function|1|
 6|Should it be manual or automatic?|objective|automatic|
 7| should it paint accurately?|objective|yes|
 8|Should it indicate after the completion process?|functions|yes|
@@ -60,7 +60,7 @@ Revised Problem definition :"Design a wall painting  machine which should be aut
 
 1.It should be spraying machine.
 
-2. Machine should store two different colour.
+2. Machine should store only one colour.
 
 3. Machine should indicate the process of completion.
 
@@ -72,4 +72,4 @@ Revised Problem definition :"Design a wall painting  machine which should be aut
 
 VERSION 1.3
 
-"Design a wall painting spray machine which should  paint plane,automatic and paint accurately.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store two different colour.  Machine should run on electricity and should have battery backup. The machine should indicate the process of completion and the amount of paint left in it".
+"Design a wall painting spray machine which should  paint plane,automatic and paint accurately.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store only one type of colour.  Machine should run on electricity and should have battery backup. The machine should indicate the process of completion and the amount of paint left in it".
