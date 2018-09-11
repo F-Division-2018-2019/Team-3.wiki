@@ -1,5 +1,4 @@
-# use cases
-
+# Use Cases
 * Loading the paint
 
 * Turn OFF/ON the machine
