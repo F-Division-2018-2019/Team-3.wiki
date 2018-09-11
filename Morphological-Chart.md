@@ -4,4 +4,4 @@ Sl.No|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 2|Data input|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgCRXL_D3F-JOBeBjRH15pM8oMUjZiA_BcL3jJ9b_9RPVa7Qpf|https://danielmiessler.com/images/voice-regognition.png|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6s-9qdLTqD5wpJLFDMIqmRKP5Uescv8-R5L4hZTzTgb7OfKDj| |
 3|Painting tools|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBDTKd7aa6fBfTEZqHmdr8N0bGycitjQEVQ_0qYh67xmWK6azr)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8olVe6j4cpsJaCfEc5q-Z-E4dKjwd3vrspfrnj5Y79OX5Qlr)|![](https://nashvilledesignhousepainters.com/wp-content/uploads/2015/05/nashville-interior-painting-brushes-300x200.jpg)| |
 4|Moment of painting tool|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYpDeImmbRsEmlxD19-2qvOJ3ZjH5blyPNX001lPQqeGfiCQDe)|![](http://www.tij.co.jp/graphics/tool/HVBLDCMTR_lg.jpg)|![](https://www.groschopp.com/wp-content/uploads/2016/12/open-frame-universal-motor-groschopp-300px.png)
-5|Indication |
+5|Indication |https://i.ytimg.com/vi/B-uIfFgMPyw/hqdefault.jpg|
