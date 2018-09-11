@@ -4,9 +4,9 @@
 
 * Turn on/off
 
-* auto settings
+* Auto settings
 
-* paint or draw
+* Paint or draw
 
 ![](https://user-images.githubusercontent.com/42764039/45359351-e04dc280-b5e9-11e8-80eb-e4b2ea1a38b1.PNG)
 
