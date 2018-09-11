@@ -66,3 +66,4 @@ energy
 user choice/colour selection                                                                                                                                                                                                                                                                                                                                                                                     
 
 
+![](https://user-images.githubusercontent.com/42740385/45350736-2860eb00-b5d2-11e8-8fd2-ab871e8fd9bc.png)
