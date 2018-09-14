@@ -51,5 +51,6 @@ Sl.No|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 2|Painting tools|Sparyer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBDTKd7aa6fBfTEZqHmdr8N0bGycitjQEVQ_0qYh67xmWK6azr)|Painting rooler![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu8olVe6j4cpsJaCfEc5q-Z-E4dKjwd3vrspfrnj5Y79OX5Qlr)|Painting brush ![](https://nashvilledesignhousepainters.com/wp-content/uploads/2015/05/nashville-interior-painting-brushes-300x200.jpg)|Airbrush![](https://www.airbrushking.ch/images/product_images/original_images/20130621_152613.jpg) |
 3|User input|Keyboard ![](https://images-na.ssl-images-amazon.com/images/I/61BjBHY8sSL._SY355_.jpg)|Voice ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNeGEDS9ryAtia3HLqH8B8cSyxkiKG63Xe6BFtd4rV48Mk82-g)|Bluetooth![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAk7zQ8BtB2EW23pM4Nkhc3fWxLdhr-Wd5AlBL8r6gAY_SAGqX)|Joystick![](https://s.hswstatic.com/gif/joystick-intro.jpg)|
 4|Indication|sound![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb31xFCzbUGQH6etfwW15e_4fA8uKPzmv31M5pX7GVLb0ez2oG)|Alarm![](https://cdn2.iconfinder.com/data/icons/bell/100/noun_149379-512.png)|Buzzer![](https://images-na.ssl-images-amazon.com/images/I/51IUIo1mH0L._SY355_.jpg)
+5|stand|![](http://geckooptical.com/wp-content/uploads/2013/09/retort_stand.jpg)|
 
 
