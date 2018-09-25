@@ -22,15 +22,51 @@ Cost| |
 
 PUGH CHART
 
-|Objectives|Design Idea 1|Design idea 2|Design Idea 3|Design Idea 4|
-|----------|-------------|-------------|--------------|-------------|
-Safety| | | | |
-Ease of Use| | | | |
-Portability| | | | |
-Use of Standard Parts| | | | |
-Cost| | | | |
-|+ Score| | | |  |
-|- Score| | | | |
-Total| | | | |
+|Objectives|Design Idea 1|Design idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
+|----------|-------------|-------------|--------------|-------------|------------|
+Safety| | | | | |
+Ease of Use| | | | | |
+Portability| | | | | |
+Use of Standard Parts| | | | | |
+Cost| | | | | |
+|+ Score| | | |  | |
+|- Score| | | | | |
+Total| | | | | |
 
 The Best Concept Selected is
+
+JUSTIFICATION 
+
+Design Idea No|Objective|Score given| Justification|
+--------------|---------|-----------|---------------|
+| 1||||
+||Safety| | |
+| |Ease of Use| | | 
+||Portability| | |
+| |Use of Standard Parts| | |
+| |Cost| | |
+| 2||||
+||Safety| | |
+| |Ease of Use| | | 
+||Portability| | |
+| |Use of Standard Parts| | |
+| |Cost| | |
+|3 |
+||Safety| | |
+| |Ease of Use| | | 
+| |Portability| | |
+| |Use of Standard Parts| | |
+| |Cost| | |
+|4 ||||
+||Safety| | |
+| |Ease of Use| | | 
+| |Portability| | |
+| |Use of Standard Parts| | |
+| |Cost| | |
+|5||||
+||Safety| | |
+| |Ease of Use| | | 
+||Portability| | |
+| |Use of Standard Parts| | |
+| |Cost| | |
+          
