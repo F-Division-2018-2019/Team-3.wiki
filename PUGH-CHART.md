@@ -14,11 +14,11 @@
 
 |Objectives|Weightage|
 |----------|---------|
-Safety| |
-Ease of Use| |
-Portability| |
-Use of Standard Parts|  |
-Cost| |
+Safety|9|
+Ease of Use| 7 |
+Portability| 6|
+Use of Standard Parts| 8 |
+Cost| 8|
 
 * PUGH CHART
 
