@@ -19,3 +19,5 @@ Ease of Use| |
 Portability| |
 Use of Standard Parts|  |
 Cost| |
+
+PUGH CHART
