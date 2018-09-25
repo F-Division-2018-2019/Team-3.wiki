@@ -1,4 +1,4 @@
-IDENTIFIED AND PRIORITISED OBJECTIVES
+* IDENTIFIED AND PRIORITISED OBJECTIVES
 
 1.Safety
 
@@ -10,7 +10,7 @@ IDENTIFIED AND PRIORITISED OBJECTIVES
 
 5.Cost
 
-Assign Weightage for the stated Objectives
+* Assign Weightage for the stated Objectives
 
 |Objectives|Weightage|
 |----------|---------|
@@ -20,7 +20,7 @@ Portability| |
 Use of Standard Parts|  |
 Cost| |
 
-PUGH CHART
+* PUGH CHART
 
 |Objectives|Design Idea 1|Design idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
 |----------|-------------|-------------|--------------|-------------|------------|
@@ -35,7 +35,7 @@ Total| | | | | |
 
 The Best Concept Selected is
 
-JUSTIFICATION 
+* JUSTIFICATION 
 
 Design Idea No|Objective|Score given| Justification|
 --------------|---------|-----------|---------------|
