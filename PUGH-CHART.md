@@ -25,15 +25,15 @@ Cost| 8|
 |Objectives|Design Idea 1|Design idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
 |----------|-------------|-------------|--------------|-------------|------------|
 Safety|+ |+ |++ |Datum |+ |
-Ease of Use| | | |Datum | |
-Portability| | | |Datum | |
-Use of Standard Parts| | | |Datum | |
-Cost| | | |Datum | |
-|+ Score| | | |  | |
-|- Score| | | | | |
-Total| | | | | |
+Ease of Use|+ |+ |++ |Datum |- |
+Portability|+ |- |+ |Datum |- |
+Use of Standard Parts|+ |- |++ |Datum |-- |
+Cost|+ |-- |++ |Datum |-- |
+|+ Score| 38|17 |70 | - |9 |
+|- Score| 0|30 | 0|- |45 |
+Total|38 |-13 |70 |- |-36 |
 
-The Best Concept Selected is
+The Best Concept Selected is Design Idea 3
 
 * JUSTIFICATION 
 
