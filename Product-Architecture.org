@@ -6,11 +6,18 @@ subsystem
 [[https://user-images.githubusercontent.com/42740385/46101764-5f4a1a00-c1ea-11e8-8768-4f376de4994a.PNG]]
 
 The subunits identified are as follows:
-* painting unit
-* movement unit
-* interfacing unit
+1. painting unit
+2. movement unit
+3. interfacing unit
 
-|Subunit|Flow|Movement unit|Painting unit|
+Subunit|Flow|Movement unit|Painting unit|
+
 --------|----|-------------|-------------|
+
+Painting unit|Energy flow|yes|no|
+
+-------------|Material flow|no|no|
+-------------|Data flow|yes|yes|
+-------------|Spatial flow|no|no|
 
 
