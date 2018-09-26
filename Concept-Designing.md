@@ -6,7 +6,7 @@
 
 fig(1)
 
-In this concept,painting tool used here is the roller, which moves in vertical direction(upward and downward movement).The movement of the roller is achieved by sprocket and chain which are attached to the frame stand.This whole system works on electric supply and user input is through Bluetooth connection.
+In this concept,painting tool used is the roller, which moves in vertical direction(upward and downward movement).The movement of the roller is achieved by sprocket and chain which are attached to the frame stand.This whole system works on electric supply and user input is through Bluetooth connection.
 
 
 # concept 2
@@ -23,7 +23,7 @@ In concept 2 air brush act as painting tool which is attached to frame stand thr
 
 fig(3)
 
-In this concept,painting tool used here is sprayer.It is interesting to notice that the movement of the drawing tool is in both vertical and horizontal direction.Here two sprockets are used for the movement.Machine is operated through electricity. The machine takes input through Bluetooth connection. 
+In this concept,painting tool used  is the sprayer.It is interesting to notice that the movement of the drawing tool is in both vertical and horizontal direction.Here two sprockets are used for the movement.Machine is operated through electricity. The machine takes input through Bluetooth connection. 
 
 # concept 4
 
