@@ -11,12 +11,12 @@ The subunits identified are as follows:
 3. interfacing unit
 
 
-Subunit | Flow | Movement unit | Painting unit |
 
--------- |---- |------------- |------------- |
+Subunit|Flow|Movement unit|Painting unit|
+
+-------|----|-------------|-------------|
 
 Painting unit|Energy flow|yes|no|
-
 -------------|Material flow|no|no|
 -------------|Data flow|yes|yes|
 -------------|Spatial flow|no|no|
