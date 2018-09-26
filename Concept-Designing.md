@@ -6,13 +6,15 @@
 
 fig(1)
 
-In this concept,the painting tool used here is the roller which moves in vertical direction(upward and downward movement).The movement of the roller is achieved by sprocket and chain which are attached to the frame stand.This whole system works on electric supply and user input is through Bluetooth connection.
+In this concept,painting tool used here is the roller, which moves in vertical direction(upward and downward movement).The movement of the roller is achieved by sprocket and chain which are attached to the frame stand.This whole system works on electric supply and user input is through Bluetooth connection.
 
 
 # concept 2
 
 ![](https://user-images.githubusercontent.com/42764039/46022808-f0dd5d00-c100-11e8-865a-3fc147df7aeb.png)
+
 fig(2)
+
 In concept 2 air brush act as painting tool which is attached to frame stand through movable disc.The sprocket and chain which is attached to the motor is for the movement of air brush. For the working of the system motor should be charged.Here keyboard is used for user input.
 
 # concept 3
