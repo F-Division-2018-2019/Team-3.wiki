@@ -40,33 +40,33 @@ The Best Concept Selected is Design Idea 3
 Design Idea No|Objective|Score given| Justification|
 --------------|---------|-----------|---------------|
 | 1||||
-||Safety| | |
-| |Ease of Use| | | 
-||Portability| | |
-| |Use of Standard Parts| | |
-| |Cost| | |
+||Safety|9 | |
+| |Ease of Use|7 | | 
+||Portability|6 | |
+| |Use of Standard Parts|8 | |
+| |Cost|8 | |
 | 2||||
-||Safety| | |
-| |Ease of Use| | | 
-||Portability| | |
-| |Use of Standard Parts| | |
-| |Cost| | |
+||Safety|9 | |
+| |Ease of Use|7 | | 
+||Portability|-6 | |
+| |Use of Standard Parts|-8 | |
+| |Cost|-16 | |
 |3 |
-||Safety| | |
-| |Ease of Use| | | 
-| |Portability| | |
-| |Use of Standard Parts| | |
-| |Cost| | |
+||Safety|18 | |
+| |Ease of Use|14 | | 
+| |Portability|6 | |
+| |Use of Standard Parts|16 | |
+| |Cost|16 | |
 |4 ||||
-||Safety| | |
-| |Ease of Use| | | 
-| |Portability| | |
-| |Use of Standard Parts| | |
-| |Cost| | |
+||Safety|- | |
+| |Ease of Use|- | | 
+| |Portability|- | |
+| |Use of Standard Parts|- | |
+| |Cost|- | |
 |5||||
-||Safety| | |
-| |Ease of Use| | | 
-||Portability| | |
-| |Use of Standard Parts| | |
-| |Cost| | |
+||Safety|9 | |
+| |Ease of Use|-7 | | 
+||Portability|-6 | |
+| |Use of Standard Parts|-16 | |
+| |Cost|-16 | |
           
