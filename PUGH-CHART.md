@@ -24,7 +24,7 @@ Cost| 8|
 
 |Objectives|Design Idea 1|Design idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
 |----------|-------------|-------------|--------------|-------------|------------|
-Safety| | | |Datum | |
+Safety|+ |+ |++ |Datum |+ |
 Ease of Use| | | |Datum | |
 Portability| | | |Datum | |
 Use of Standard Parts| | | |Datum | |
