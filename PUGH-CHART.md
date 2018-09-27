@@ -42,9 +42,9 @@ Design Idea No|Objective|Score given| Justification|
 | 1||||
 ||Safety|9 |there is a chance very less chance of the support falling down |
 | |Ease of Use|7 |these model is heavy and more weight is on one side.| 
-||Portability|6 | it|
-| |Use of Standard Parts|8 | |
-| |Cost|8 | |
+||Portability|6 |it is slightly easy to port as it is light weight|
+| |Use of Standard Parts|8 |the parts used can be easily available in the market |
+| |Cost|8 | the cost of production is moderate|
 | 2||||
 ||Safety|9 | |
 | |Ease of Use|7 | | 
