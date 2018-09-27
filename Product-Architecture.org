@@ -2,6 +2,8 @@ subsystem
 
 [[https://user-images.githubusercontent.com/42740385/46098130-4ab55400-c1e1-11e8-9bbc-91d998071d7e.PNG]]
 
+[[https://user-images.githubusercontent.com/42736847/46137721-da054a80-c267-11e8-8f18-81ecbc8c4a74.PNG]]
+
 * Clustering of Subsystem
 [[https://user-images.githubusercontent.com/42740385/46101764-5f4a1a00-c1ea-11e8-8768-4f376de4994a.PNG]]
 
@@ -20,12 +22,16 @@ INTERACTIONS OF SUB UNITS
 ||Spatial flow|Yes|no|
 
 
+
+
 |Subunit|Flow|Painting unit|Interfacing unit|
 |-------|----|-------------|--------------|
 |Movement unit|Energy flow|yes|yes|
 | |Material flow|no|no|
 | |Data flow|no|no|
 ||Spatial flow|Yes|no|
+
+
 
 
 |Subunit|Flow|Movement unit|Painting unit|
