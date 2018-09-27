@@ -5,20 +5,18 @@ subsystem
 * Clustering of Subsystem
 [[https://user-images.githubusercontent.com/42740385/46101764-5f4a1a00-c1ea-11e8-8768-4f376de4994a.PNG]]
 
-The subunits identified are as follows:
+The sub units identified are as follows:
 1. painting unit
 2. movement unit
 3. interfacing unit
 
+INTERACTIONS OF SUB UNITS
 
-
-Subunit|Flow|Movement unit|Painting unit|
-
--------|----|-------------|-------------|
-
-Painting unit|Energy flow|yes|no|
--------------|Material flow|no|no|
--------------|Data flow|yes|yes|
--------------|Spatial flow|no|no|
+|Subunit|Flow|Movement unit|Interfacing unit|
+|-------|----|-------------|--------------|
+|Painting unit|Energy flow|yes|yes|
+| |Material flow|no|no|
+| |Data flow|no|yes|
+||Spatial flow|Yes|no|
 
 
