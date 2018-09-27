@@ -28,7 +28,9 @@ In this concept,painting tool used  is the sprayer.It is interesting to notice t
 # concept 4
 
 ![](https://user-images.githubusercontent.com/42764039/46022501-609f1800-c100-11e8-8175-31758976774a.png)
+In this concept,we use airbrush for painting.The vertical movement is obtained by robot arm and the horizontal movement by sprocket and chain mechanism.User input is through joystick and system work through electric supply.
 
 # concept 5
 
 ![](https://user-images.githubusercontent.com/42764039/46023044-63e6d380-c101-11e8-932c-e16d5b909772.png)
+In concept 5 we use spray gun for painting.The vertical movement is obtained by spring mechanism and horizontal movement is obtained by operating joystick and using wheels.  
