@@ -40,7 +40,7 @@ The Best Concept Selected is Design Idea 3
 Design Idea No|Objective|Score given| Justification|
 --------------|---------|-----------|---------------|
 | 1||||
-||Safety|9 | |
+||Safety|9 |as safety is most prior thing. |
 | |Ease of Use|7 | | 
 ||Portability|6 | |
 | |Use of Standard Parts|8 | |
