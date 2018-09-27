@@ -41,8 +41,8 @@ Design Idea No|Objective|Score given| Justification|
 --------------|---------|-----------|---------------|
 | 1||||
 ||Safety|9 |there is a chance very less chance of the support falling down |
-| |Ease of Use|7 | | 
-||Portability|6 | |
+| |Ease of Use|7 |these model is heavy and more weight is on one side.| 
+||Portability|6 | it|
 | |Use of Standard Parts|8 | |
 | |Cost|8 | |
 | 2||||
