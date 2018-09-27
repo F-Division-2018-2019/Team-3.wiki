@@ -52,7 +52,7 @@ Design Idea No|Objective|Score given| Justification|
 | |Use of Standard Parts|-8 |the parts used are not easily available in the market |
 | |Cost|-16 |the cost estimation is higher than the capital |
 |3 |
-||Safety|18 | this model is very safe to use,there is very less probability of harm|
+||Safety|18 | this model is very safe to use,there is very less probability of getting harm|
 | |Ease of Use|14 |it is very easy and have a very simple control operations | 
 | |Portability|6 |it is very easy to move as it is well balanced,so there is no chance of flipping |
 | |Use of Standard Parts|16 |the parts used are very easily available in the market |
