@@ -20,3 +20,20 @@ INTERACTIONS OF SUB UNITS
 ||Spatial flow|Yes|no|
 
 
+|Subunit|Flow|Painting unit|Interfacing unit|
+|-------|----|-------------|--------------|
+|Movement unit|Energy flow|yes|yes|
+| |Material flow|no|no|
+| |Data flow|no|no|
+||Spatial flow|Yes|no|
+
+
+|Subunit|Flow|Movement unit|Painting unit|
+|-------|----|-------------|--------------|
+|Interfacing unit|Energy flow|yes|yes|
+| |Material flow|no|no|
+| |Data flow|yes|yes|
+||Spatial flow|no|no|
+
+
+
