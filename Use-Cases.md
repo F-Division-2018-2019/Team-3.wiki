@@ -40,7 +40,7 @@ Instructs the machine to move|
 
 
 # Black box diagram
-![](https://user-images.githubusercontent.com/42740385/45356275-7e3c8f80-b5e0-11e8-94ab-b2260fc2f5d3.PNG)
+![](https://user-images.githubusercontent.com/42740385/46200155-86a9ff80-c32e-11e8-9e1c-71a581c0d0bd.PNG)
  # GLASS BOX
 ![](https://user-images.githubusercontent.com/42740385/45374101-c5417980-b60e-11e8-903b-5649e19e07c6.PNG)
 
