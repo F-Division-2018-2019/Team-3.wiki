@@ -24,11 +24,11 @@ INTERACTIONS OF SUB UNITS
 
 
 
-|Subunit|Flow|Painting unit|Input unit|Justification|
+|Sub unit|Flow|Painting unit|Input unit|Justification|
 |-------|----|-------------|--------------|----------|
-|Movement unit|Energy flow|yes|yes|
-| |Material flow|no|no|
-| |Data flow|no|no|
+|Movement unit|Energy flow|yes|yes|There is a current flow through movement unit,paint unit & input unit
+| |Material flow|no|no|There is no material flow from movement unit to paint unit & input unit
+| |Data flow|no|no|There is no data flow between input unit & movement unit & also movement unit & paint unit 
 ||Spatial flow|Yes|no|
 
 
