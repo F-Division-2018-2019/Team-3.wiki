@@ -10,21 +10,21 @@ subsystem
 The sub units identified are as follows:
 1. painting unit
 2. movement unit
-3. interfacing unit
+3. input unit
 
 INTERACTIONS OF SUB UNITS
 
-|Subunit|Flow|Movement unit|Interfacing unit|
-|-------|----|-------------|--------------|
-|Painting unit|Energy flow|yes|yes|
-| |Material flow|no|no|
-| |Data flow|no|yes|
-||Spatial flow|Yes|no|
+|Subunit|Flow|Movement unit|Input unit|Justification|
+|-------|----|-------------|--------------|---------|
+|Painting unit|Energy flow|yes|yes|There is a current flow through movement unit,paint unit &input unit
+| |Material flow|no|no|There is no material transformation from paint unit to movement unit &input unit
+| |Data flow|no|yes|There is no data transformation between movement unit & paint unit.But in input unit & paint unit there is data flow 
+||Spatial flow|Yes|no|Between paint unit & movement unit there is spatial arrangement by           .Between paint unit &input unit there is no spatial arrangement 
 
 
 
 
-|Subunit|Flow|Painting unit|Interfacing unit|
+|Subunit|Flow|Painting unit|Input unit|
 |-------|----|-------------|--------------|
 |Movement unit|Energy flow|yes|yes|
 | |Material flow|no|no|
@@ -36,7 +36,7 @@ INTERACTIONS OF SUB UNITS
 
 |Subunit|Flow|Movement unit|Painting unit|
 |-------|----|-------------|--------------|
-|Interfacing unit|Energy flow|yes|yes|
+|Input unit|Energy flow|yes|yes|
 | |Material flow|no|no|
 | |Data flow|yes|yes|
 ||Spatial flow|no|no|
