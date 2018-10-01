@@ -24,8 +24,8 @@ INTERACTIONS OF SUB UNITS
 
 
 
-|Subunit|Flow|Painting unit|Input unit|
-|-------|----|-------------|--------------|
+|Subunit|Flow|Painting unit|Input unit|Justification|
+|-------|----|-------------|--------------|----------|
 |Movement unit|Energy flow|yes|yes|
 | |Material flow|no|no|
 | |Data flow|no|no|
@@ -34,8 +34,8 @@ INTERACTIONS OF SUB UNITS
 
 
 
-|Subunit|Flow|Movement unit|Painting unit|
-|-------|----|-------------|--------------|
+|Subunit|Flow|Movement unit|Painting unit|Justification|
+|-------|----|-------------|--------------|------------|
 |Input unit|Energy flow|yes|yes|
 | |Material flow|no|no|
 | |Data flow|yes|yes|
