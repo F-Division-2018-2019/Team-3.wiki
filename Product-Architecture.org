@@ -36,10 +36,10 @@ INTERACTIONS OF SUB UNITS
 
 |Sub unit|Flow|Movement unit|Painting unit|Justification|
 |-------|----|-------------|--------------|------------|
-|Input unit|Energy flow|yes|yes|
-| |Material flow|no|no|
-| |Data flow|yes|yes|
-||Spatial flow|no|no|
+|Input unit|Energy flow|yes|yes|The current is flowing through movement unit & paint unit through wires.
+| |Material flow|no|no|There is no material flowing between input unit and movement unit but paint is flowing between input unit to pain unit.
+| |Data flow|yes|yes|The movement controlling data is flowing between input unit and movement unit also input unit and paint unit. 
+||Spatial flow|no|no|There is no spatial arrangement between input unit unit and movement unit and paint unit. 
 
 
 
