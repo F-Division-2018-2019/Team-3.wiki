@@ -19,7 +19,7 @@ INTERACTIONS OF SUB UNITS
 |Painting unit|Energy flow|yes|yes|There is a current flow through movement unit,paint unit &input unit
 | |Material flow|no|no|There is no material transformation from paint unit to movement unit &input unit
 | |Data flow|no|yes|There is no data transformation between movement unit & paint unit.But in input unit & paint unit there is data flow 
-||Spatial flow|Yes|no|Between paint unit & movement unit there is spatial arrangement by           .Between paint unit &input unit there is no spatial arrangement 
+||Spatial flow|Yes|no|Between paint unit & movement unit there is spatial arrangement by  slide piece         .Between paint unit &input unit there is no spatial arrangement 
 
 
 
@@ -29,7 +29,7 @@ INTERACTIONS OF SUB UNITS
 |Movement unit|Energy flow|yes|yes|There is a current flow through movement unit,paint unit & input unit
 | |Material flow|no|no|There is no material flow from movement unit to paint unit & input unit
 | |Data flow|no|no|There is no data flow between input unit & movement unit & also movement unit & paint unit 
-||Spatial flow|Yes|no|There is spatial arrangement between movement unit & paint unit though          .Between input unit and movement unit there is no spatial arrangement
+||Spatial flow|Yes|no|There is spatial arrangement between movement unit & paint unit though  sliding piece        .Between input unit and movement unit there is no spatial arrangement
 
 
 
