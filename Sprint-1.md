@@ -8,3 +8,10 @@ Sl.No|Name of material|Material with which the parts is made up of|Description a
 |4|swicth|-|-|2|-|
 |5|Rod|Aluminium|diameter 2cm,1.5feet|2|cutting|
 |6|Nut|Iron|-|7|-|
+
+
+
+
+
+
+![](https://user-images.githubusercontent.com/42764039/47565597-a725a380-d946-11e8-8a5a-37841397dbf4.png)
