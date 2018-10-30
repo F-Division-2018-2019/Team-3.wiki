@@ -10,7 +10,7 @@ Sl.No|Name of material|Material with which the parts is made up of|Description a
 |6|Nut|Iron|-|7|-|
 |7|Wires|copper|Male to female,male to male|25|-|
 |8|Relay|-|2 channel relay|1|-|
-
+|9|Battery1|-|
 
 
 
