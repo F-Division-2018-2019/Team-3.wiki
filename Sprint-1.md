@@ -5,9 +5,12 @@ Sl.No|Name of material|Material with which the parts is made up of|Description a
 |1|chain|Metal|3.5 feet long ,tough|1|cutting|
 |2|Sprocket|Metal|70/100cc|2 |- |
 |3|Steeper Motor| - |12v|1| - |
-|4|swicth|-|-|2|-|
+|4|Aurdino mega 2560|-|-|1|-|
 |5|Rod|Aluminium|diameter 2cm,1.5feet|2|cutting|
 |6|Nut|Iron|-|7|-|
+|7|Wires|copper|Male to female,male to male|25|-|
+|8|Relay|-|2 channel relay|1|-|
+
 
 
 
