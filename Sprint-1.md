@@ -2,17 +2,9 @@
 
 Sl.No|Name of material|Material with which the parts is made up of|Description about part |Quality required|Fabricating Process if needed
 -----|----------------|---------------------------|-----------------------|----------------|-----------------------------
-|1|chain|Metal|3.5 feet long ,tough|1|cutting|
-|2|Sprocket|Metal|70/100cc|2 |- |
-|3|Steeper Motor| - |12v|1| - |
-|4|Aurdino mega 2560|-|-|1|-|
-|5|Rod|Aluminium|diameter 2cm,1.5feet|2|cutting|
-|6|Nut|Iron|-|7|-|
-|7|Wires|copper|Male to female,male to male|25|-|
-|8|Relay|-|2 channel relay|1|-|
-|9|Battery1|-|12 v|1|-|
-
-
+|1|Base|wood|2ft width ,2cm thickness,8 cm breadth|1|cutting|
+|2|Base|Wood|2ft width,2cm thickness,13cm breadth|1|cutting|
+|3|Rods|steel|1.4 cm radius,hallow,1.5 ft length|4|cutting|
 
 ### CIRCUIT DIAGRAM
 
