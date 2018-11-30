@@ -1,21 +1,21 @@
 
 sl.no|Questoins such as|This questions help the designer to|answers to the question|
 -----|-----------------|-----------------------------------|-----------------------|
-1    |What is the max weight and size of the wall painting machine?|constraint|weight-4kg,size-1*1.5ft|
-2    |What should be the size of the storage valut?| constraints|500ml|
+1    |What is the max weight and size of the wall painting machine?|constraint|weight-4kg,size-2*2.5ft|
+2    |What should be the size of the storage valut?| constraints|200ml|
 3    |What should be the cost of wall painting machine?|constraint|RS 5000|
 4    |Do you often carry machine?|objective|yes|
 5    |How many different colours needed to be stored?|function|1|
 6|Should it be manual or automatic?|objective|automatic|
-7| should it paint accurately?|objective|yes|
-8|Should it indicate after the completion process?|functions|yes|
-9|Should it indicate the paint left out?|function|yes|
+7| should it paint?|objective|yes?
+8|Should it indicate after the completion process?|functions|No|
+9|Should the paint in valut be visible?|function|yes|
 10|Should the machine design the wall or paint it plane?|objective|paint|
-11|What is the max size of wall that has to be painted by machine|constraint|20*20inches
+11|What is the max size of wall that has to be painted by machine|constraint|1.5*1.5ft
 12|Should the machine spray or paint?|function|spray|
-13|Should machine clean the wall before painting?|function|no|
-14|Should it run on electricity?|function|yes|
-15|Should it have battery backup?|function|yes|
+13|Should machine clean the wall before painting?|function|No|
+14|Should it run on electricity?|function|Yes|
+15|Should it have battery backup?|function|No|
 
 
 Following is the information obtained from basic research and customer interaction
