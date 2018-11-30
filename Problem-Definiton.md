@@ -24,7 +24,7 @@ Observation and from lit.survey|Requirements|
 -------------------------------|------------|
 Based on the weight of other machine and weight that a person can carry|the total weight must be below 4 kg|
 Based on the cost of completing products in the market|cost of the machine should lie within the range Rs2000-Rs5000|
-Based on the storage capacity of the paint of  other machine|it should be less than 500ml|
+Based on the storage capacity of the paint of  other machine|it should be less than 200ml|
 
 # List of design objectives
 * Machine should be automatic
@@ -48,13 +48,13 @@ VERSION 1.1
 
 
 # Identified constraints
-1. Maximum weight and size of the painting machine should be 4kg and 1*1.5ft respectively.
-2. The size of storage valut should be 500ml.
+1. Maximum weight and size of the painting machine should be 4kg and 2*2.5ft respectively.
+2. The size of storage valut should be 200ml.
 3. Cost of the wall painting machine should not exceed Rs5000/-.
 
  VERSION 1.2
 
-Revised Problem definition :"Design a wall painting  machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 1*1.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 500ml".
+Revised Problem definition :"Design a wall painting  machine which should be automatic,paint plane and eco-friendly.Maximum weight and size of the machine should be 4kg and 2*2.5ft respectively.Cost of the machine should not exceed Rs5000/- and Size of the vault should be 200ml".
  
 # Established function
 
@@ -62,14 +62,10 @@ Revised Problem definition :"Design a wall painting  machine which should be aut
 
 2. Machine should store only one colour.
 
-3. Machine should indicate the process of completion.
+3. Machine should run on electricity.
 
-4. Machine should indicate the amount of paint left in it.
-
-5. Machine should have battery back up.
-
-6. Machine should run on electricity. 
+4. Amount of paint  should be  visible. 
 
 VERSION 1.3
 
-"Design a wall painting spray machine which should  paint plane,automatic and paint accurately.Maximum weight and size of the machine should be 4kg and 1*1.5ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 500ml.It should be portable and should store only one type of colour.  Machine should run on electricity and should have battery backup. The machine should indicate the process of completion and the amount of paint left in it".
+"Design a wall painting spray machine which should  paint plane,automatic.Maximum weight and size of the machine should be 4kg and 2*2.5Ft  respectively.Cost of the machine should not exceed Rs5000/- and size of the vault should be 200Ml.It should be portable and should store only one type of colour.  Machine should run on electricity.The paint colour should be visible".
