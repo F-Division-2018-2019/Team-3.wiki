@@ -1,3 +1,4 @@
+
 # Bill Of Material
 
 |Sl.No|Name of material|Material with which the parts is made up of|Description about part |Quality required|Fabricating Process if needed
@@ -7,3 +8,12 @@
 |3|Box|Acrylic Sheet|11x11x14 cm|1|joining|
 |4|Nuts and Bolts|Metal|1/2' inch |48|-|
 |5|L-clamps|Metal|1/2' inch|24|-|
+
+# 3D Model
+
+
+
+![sprint2](https://user-images.githubusercontent.com/42736847/49502629-76b51b80-f89b-11e8-8f24-5abd1548eeea.PNG)
+
+
+
