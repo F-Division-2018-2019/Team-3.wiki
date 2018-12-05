@@ -33,7 +33,8 @@ Cost|+ |-- |++ |Datum |-- |
 |- Score| 0|30 | 0|- |45 |
 Total|38 |-13 |70 |- |-36 |
 
-The Best Concept Selected is Design Idea 3
+
+* The Best Concept Selected is   **Design Idea 3**
 
 * JUSTIFICATION 
 
