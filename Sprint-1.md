@@ -8,4 +8,8 @@ Sl.No|Name of material|Material with which the parts is made up of|Description a
 
 
 
+![02](https://user-images.githubusercontent.com/42736847/49491893-faf7a680-f87b-11e8-963e-199e6d49f051.PNG)
+
+
+
 
