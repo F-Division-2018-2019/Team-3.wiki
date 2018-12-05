@@ -1,3 +1,20 @@
+# FLOW CHART
+
+
+![](https://user-images.githubusercontent.com/42764039/49517831-1639d480-f8c3-11e8-80dd-86ef5fd5b06f.png)
+
+
+
+# CIRCUIT DIAGRAM
+
+![](https://user-images.githubusercontent.com/42764039/49449939-ff7f7900-f801-11e8-9f3a-80861bbf1e5b.png)
+
+
+
+
+
+
+
 # Bill Of Material
 
 Sl.No|Name of material|Material with which the parts is made up of|Description about part |Quality required|Fabricating Process if needed
@@ -12,13 +29,7 @@ Sl.No|Name of material|Material with which the parts is made up of|Description a
 |8|Pipe|1.5 ft|1|cutting|
 
 
-# CIRCUIT DIAGRAM
 
-![](https://user-images.githubusercontent.com/42764039/49449939-ff7f7900-f801-11e8-9f3a-80861bbf1e5b.png)
-
-# FLOW CHART
-
-![](https://user-images.githubusercontent.com/42764039/49517831-1639d480-f8c3-11e8-80dd-86ef5fd5b06f.png)
 
 # 3D Model
 
