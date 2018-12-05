@@ -19,3 +19,7 @@ Sl.No|Name of material|Material with which the parts is made up of|Description a
 # FLOW CHART
 
 ![](https://user-images.githubusercontent.com/42764039/49517831-1639d480-f8c3-11e8-80dd-86ef5fd5b06f.png)
+
+# 3D Model
+
+![](https://user-images.githubusercontent.com/42736847/49518429-a593b780-f8c4-11e8-9611-69802e98aa87.PNG)
